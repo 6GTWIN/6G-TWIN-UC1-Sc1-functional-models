@@ -29,7 +29,7 @@ The models were trained on synthetic data from the VIAVI AI RAN Scenario Generat
 
 ## Data
 
-The datasets are published on Zenodo: [Zenodo DOI]. Only the training dataset (505 AI RSG runs) is needed to retrain the models. The training script expects one folder per simulation run, each containing the AI RSG exports at 1 s resolution (`.csv` or `.csv.gz`):
+The datasets are published on Zenodo: https://doi.org/10.5281/zenodo.25328035. Only the training dataset (505 AI RSG runs) is needed to retrain the models. The training script expects one folder per simulation run, each containing the AI RSG exports at 1 s resolution (`.csv` or `.csv.gz`):
 
 ```
 dataset/
