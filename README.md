@@ -1,6 +1,6 @@
 # 6G-TWIN UC1 Scenario 1: functional models for robot handover and QoS-aware decisions
 
-This repository contains the AI-based functional models developed by LIST for **Use Case 1, Scenario 1** (NDT-assisted teleoperated driving) of the [6G-TWIN](https://github.com/6GTWIN/) project.
+This repository contains the AI-based functional models developed by LIST for **Use Case 1, Scenario 1** (NDT-assisted teleoperated driving) of the [6G-TWIN](https://6g-twin.eu/) project.
 
 A teleoperated robot (`Robodog-1`) moves between the cells of a private 5G network. Three Random Forest models predict:
 
